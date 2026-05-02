@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Replica buscador de google</title>
+    <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+        <!--  NOTA:El CSS implementado en este programasolo se usó para acomodar los elementos. 
+         No incluye estilos avanzados como animaciones, transiciones o efectos 3D
+         Es una decicion mas que todo personal para mejorar la experiencia del usuario. -->
+
+    <!-- HEADER -->
+    <header class="barra-superior">
+        <div class="enlaces-derecha">
+            <a href="#">Gmail</a>
+            <a href="#">Imágenes</a>
+            <button class="icono-apps" title="Aplicaciones de Google">
+                <img src="./images/logo-google-apps.png" alt="Google Apps" class="icono-img">
+            </button>
+            <button class="btn-cuenta" title="Cuenta de Google">
+                <img src="./images/logo-user.png" alt="Cuenta de Google" class="avatar-img">
+            </button>
+        </div>
+    </header>
+
+    <!-- MAIN -->
+    <main class="contenedor-principal">
+        <img src="./images/logo-google.png" alt="Logo Google" class="logo">
+        
+        <form action="https://www.google.com/search" method="GET">
+            <div class="contenedor-busqueda">
+                <input type="text" name="q" class="barra-busqueda" placeholder="Buscar en Google o escribe una URL">
+                
+                <div class="iconos-derecha">
+                    <button class="icono-btn" title="Búsqueda por voz">
+                        <img src="./images/logo-microphone.png" alt="Micrófono" class="icono-img">
+                    </button>
+                    
+                    <button class="icono-btn" title="Búsqueda con cámara">
+                        <img src="./images/logo-camara.png" alt="Cámara" class="icono-img">
+                    </button>
+                    
+                    <button class="icono-btn btn-ia" title="Modo IA">
+                        <span class="ia-texto">Modo IA</span>
+                    </button>
+                </div>
+            </div>
+            
+            <div class="botones">
+                <button type="submit" class="btn">Buscar con Google</button>
+                <button type="button" class="btn">Voy a tener suerte</button>
+            </div>
+        </form>
+    </main>
+
+    <!-- FOOTER -->
+<footer>
+    <div class="ecuador">Ecuador</div>
+    <div class="enlaces-pie">
+        <div class="enlaces-izquierda">
+            <a href="#">Sobre Google</a>
+            <a href="#">Publicidad</a>
+            <a href="#">Negocios</a>
+            <a href="#">Cómo funciona la Búsqueda</a>
+        </div>
+        <div class="enlaces-derecha">
+            <a href="#">Privacidad</a>
+            <a href="#">Condiciones</a>
+            <a href="#">Configuración</a>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>

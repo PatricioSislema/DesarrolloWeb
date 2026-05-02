@@ -1,0 +1,160 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: Arial, sans-serif;
+}
+
+/* ========== Estilos del Header ========== */
+.barra-superior {
+    display: flex;
+    justify-content: flex-end;
+    padding: 15px 20px;
+}
+
+.enlaces-derecha {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.barra-superior a {
+    text-decoration: none;
+    color: #202124;
+    font-size: 13px;
+}
+
+.barra-superior a:hover {
+    text-decoration: underline;
+}
+
+.icono-apps {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 4px;
+}
+
+.btn-cuenta {
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.avatar-img {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+}
+
+.icono-img {
+    width: 20px;
+    height: 20px;
+}
+
+/* ========== Estilos del Main ========== */
+.contenedor-principal {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.logo {
+    width: 272px;
+    margin-bottom: 25px;
+}
+
+/* Estilos para la barra de búsqueda */
+.contenedor-busqueda {
+    position: relative;
+    width: 584px;
+    margin: 0 auto;
+}
+
+.barra-busqueda {
+    width: 100%;
+    padding: 14px 140px 14px 20px;
+    font-size: 16px;
+    border: 1px solid #dfe1e5;
+    border-radius: 24px;
+    outline: none;
+}
+
+/* Estilos para los iconos dentro de la barra */
+.iconos-derecha {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    gap: 8px;
+}
+
+.icono-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 4px;
+}
+
+.btn-ia {
+    background: #f8f9fa;
+    border-radius: 16px;
+    padding: 4px 10px;
+}
+
+.ia-texto {
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* Estilos para los botones de búsqueda */
+.botones {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.btn {
+    background: #f8f9fa;
+    border: 1px solid #dadce0;
+    border-radius: 4px;
+    padding: 10px 20px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+/* ========== Estilos del Footer ========== */
+footer {
+    background: #f2f2f2;
+    margin-top: auto;
+}
+
+.ecuador {
+    padding: 15px 30px;
+    color: #70757a;
+    font-size: 15px;
+    border-bottom: 1px solid #dadce0;
+}
+
+.enlaces-pie {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 30px;
+}
+
+.enlaces-izquierda, .enlaces-derecha {
+    display: flex;
+    gap: 20px;
+}
+
